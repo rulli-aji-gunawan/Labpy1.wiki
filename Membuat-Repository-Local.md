@@ -1,1 +1,1 @@
-![Membuat Repository Local](https://user-images.githubusercontent.com/56189248/66397654-7844f800-ea06-11e9-85b4-dfe938cbb179.png)
+![Membuat Repository Local](https://user-images.githubusercontent.com/56189248/66398630-52205780-ea08-11e9-9055-3098fc83f554.png)
