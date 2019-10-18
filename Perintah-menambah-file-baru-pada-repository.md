@@ -1,0 +1,1 @@
+![Perintah menambah file baru pada repository](https://user-images.githubusercontent.com/56189248/67097328-134a8880-f1e4-11e9-854f-0c1a262d4ca5.png)
